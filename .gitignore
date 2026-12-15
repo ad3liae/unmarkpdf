@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# never commit real PDFs by accident (they may contain client data)
+*.pdf
